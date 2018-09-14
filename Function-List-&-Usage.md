@@ -4,7 +4,7 @@ function getRouteList()
 ```
 ### Parameters
 None
-### Example
+### Usage
 ```javascript
 rutgersjs.getRouteList().then(function(list){
 	console.log(list)
@@ -55,3 +55,5 @@ function getStopsOnRoute(routeTitle)
 **Type:** String
 
 **Description** Title of desired route to find stops along
+
+### Usage
