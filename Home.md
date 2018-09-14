@@ -15,7 +15,7 @@ rutgersjs is mostly asynchronous in its operation, making requests to the rutger
 Aside from predicting bus arrival times at stops, some other information could prove useful for developers.
 
 ```javascript
-function getStops(routeTitle)
+function getStopsOnRoute(routeTitle)
 ```
 Returns a promise holding an object containing the route title, route tag, and an array of objects representing its associated stops
 
