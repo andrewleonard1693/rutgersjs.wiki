@@ -4,7 +4,7 @@ function getRouteList()
 ```
 ### Parameters
 None
-#### Example
+### Example
 ```javascript
 rutgersjs.getRouteList().then(function(list){
 	console.log(list)
