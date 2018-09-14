@@ -24,7 +24,7 @@ Here's how to use it
 ```javascript
 const rutgersjs = require('rutgersjs')
 
-rutgersjs.getStops("EE").then(function(stops){
+rutgersjs.getStopsOnRoute("EE").then(function(stops){
 	console.log(stops)
 })
 ```
