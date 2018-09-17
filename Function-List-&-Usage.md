@@ -53,6 +53,7 @@ rutgersjs.getRouteList().then(function(list){
 ```javascript
 function getStopsOnRoute(routeTitle)
 ```
+Used to get all stops that are a on a specified bus route 
 ### Parameters
 **Type:** String
 
