@@ -1,4 +1,6 @@
 # getRouteList
+Used to retrieve a list of all routes associated with rutgers buses
+
 ```javascript
 function getRouteList()
 ```
@@ -150,4 +152,10 @@ rutgersjs.getStopsOnRoute('EE').then(function(stops){
        title: 'College Avenue Student Center',
        lat: 40.50342,
        lon: -74.45215 } ] }
+```
+
+# getStop
+
+```javascript
+function getStop(stopTitle)
 ```
