@@ -72,3 +72,19 @@ rutgersjs.getRoutePredictions("EE").then(function(predictions){
 	console.log(predictions)
 }).catch(err =>console.log(err))
 ```
+#getStopPredictions
+Used to get predictions for a single stop for all routes that are associated with that stop
+```javascript
+function getStopPredictions(stopTitle)
+```
+### Parameters
+**Type:** String
+
+**Description:** The title of the stop for which you would like to get predictions for
+
+### Usage
+```javascript
+rutgersjs.getStopPredictions("Scott Hall").then(function(predictions){
+	console.log(predictions)
+}).catch(err =>console.log(err))
+```
