@@ -57,3 +57,18 @@ rutgersjs.getAllStops().then(function(stops){
 	console.log(stops)
 }).catch(err =>console.log(err))
 ```
+# getRoutePredictions
+Used to get bus arrival predictions for all stops associated with a specific route
+```javascript
+function getRoutePredictions(routeTitle)
+```
+### Parameters
+**Type:** String
+
+**Description:** Route for which you want to find stop predictions for
+### Usage 
+```javascript
+rutgersjs.getRoutePredictions("EE").then(function(predictions){
+	console.log(predictions)
+}).catch(err =>console.log(err))
+```
