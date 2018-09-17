@@ -156,7 +156,17 @@ rutgersjs.getStopsOnRoute('EE').then(function(stops){
 ```
 
 # getStop
-
+Used to get a stop by the specified title. This will return an object containing the specified stop's tag, title, latitude, and longitude
 ```javascript
 function getStop(stopTitle)
+```
+### Parameters
+**Type:** String
+
+**Description** Title of the stop to retrieve
+### Usage
+```javascript
+rutgersjs.getStop("Scott Hall").then(function(stop){
+	console.log(stop)
+}).catch(err =>console.log(err))
 ```
