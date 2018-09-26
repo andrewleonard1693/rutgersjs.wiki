@@ -1,14 +1,14 @@
 # Introduction
 rutgersjs is a Rutgers API wrapper based in node.js. In its current form, rutgersjs supports retrieving common
 information about bus routes, stops, predictions and locations. Further releases will include methods
-to interact with other facets of the Rutgers API such as Schedule of Classes and Events.
+to interact with other services of the Rutgers API such as Schedule of Classes and Events.
 
-The goal of rutgersjs is to provide a flexible, comprehensive interface to the Rutgers API.
+The goal of rutgersjs is to provide a flexible, comprehensive interface to the various Rutgers API services.
 
 Credit to [nextbusjs](https://github.com/rf/nextbusjs) and its developer [Russ Frank](https://github.com/rf/nextbusjs) for helping influence the creation of this project.
 
 # Features
-rutgersjs is mostly asynchronous in its operation, making requests to the rutgers api endpoints. Because of this, all functions included in rutgersjs return javascript promises. This makes it easier and cleaner to manage the asynchronous operations. Lets look at some examples.
+rutgersjs is mostly asynchronous in its operation, making requests to the nextbus api endpoints for rutgers. Because of this, all functions included in rutgersjs return javascript promises. This makes it easier and cleaner to manage the asynchronous operations.
 
 ## A Few Examples
 
