@@ -72,7 +72,7 @@ rutgersjs.getRoutePredictions("EE").then(function(predictions){
 	console.log(predictions)
 }).catch(err =>console.log(err))
 ```
-#getStopPredictions
+# getStopPredictions
 Used to get predictions for a single stop for all routes that are associated with that stop
 ```javascript
 function getStopPredictions(stopTitle)
